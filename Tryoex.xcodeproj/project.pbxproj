@@ -1,0 +1,537 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00C122C2B8D261500338A06 /* View+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00C122B2B8D261500338A06 /* View+Extension.swift */; };
+		A016AD142B8FB40A00AB91B2 /* DeleteBudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A016AD132B8FB40A00AB91B2 /* DeleteBudgetView.swift */; };
+		A0243EE32B8C81D9008E29D7 /* DateIntervalPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0243EE22B8C81D9008E29D7 /* DateIntervalPickerView.swift */; };
+		A0243EE52B8CB509008E29D7 /* AmountFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0243EE42B8CB509008E29D7 /* AmountFormatter.swift */; };
+		A026F30A2B915E94000021CC /* SettingsManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A026F3092B915E94000021CC /* SettingsManagerView.swift */; };
+		A026F30C2B915F46000021CC /* SelectCurrencyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A026F30B2B915F46000021CC /* SelectCurrencyView.swift */; };
+		A039AAD12B856853008EA70D /* ScreenSizes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A039AAD02B856853008EA70D /* ScreenSizes.swift */; };
+		A048B6962B93B00700DD2E5D /* EraseAlldataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A048B6952B93B00700DD2E5D /* EraseAlldataView.swift */; };
+		A067CCEA2B8F89250052A935 /* AddMonthlyBudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A067CCE92B8F89250052A935 /* AddMonthlyBudgetView.swift */; };
+		A067CCEE2B8F9C650052A935 /* TransactionHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A067CCED2B8F9C650052A935 /* TransactionHelper.swift */; };
+		A067CCF02B8FAC780052A935 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A067CCEF2B8FAC780052A935 /* Date+Extensions.swift */; };
+		A067CCF22B8FAC8B0052A935 /* Periods.swift in Sources */ = {isa = PBXBuildFile; fileRef = A067CCF12B8FAC8B0052A935 /* Periods.swift */; };
+		A0732EA72B90F987000145BD /* CurrencyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0732EA62B90F987000145BD /* CurrencyViewModel.swift */; };
+		A076BFC02B86142D0066B137 /* TransactionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A076BFBF2B86142D0066B137 /* TransactionCard.swift */; };
+		A09624442B87ED02004477FB /* TransactionCardSubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09624432B87ED02004477FB /* TransactionCardSubView.swift */; };
+		A0A241AA2B89823A0097B638 /* ConfirmDeleteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A241A92B89823A0097B638 /* ConfirmDeleteView.swift */; };
+		A0A9C8232B8776720073054E /* DateFormatter+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A9C8222B8776720073054E /* DateFormatter+Extensions.swift */; };
+		A0B251EA2B8E59E3006AE2CB /* CurrencyHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B251E92B8E59E3006AE2CB /* CurrencyHelper.swift */; };
+		A0B251EC2B8E6018006AE2CB /* CurrencyCodes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B251EB2B8E6018006AE2CB /* CurrencyCodes.swift */; };
+		A0B251F02B8E7488006AE2CB /* MonthlyBudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B251EF2B8E7488006AE2CB /* MonthlyBudgetView.swift */; };
+		A0BE97542B858A1800D86D6F /* Categories.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0BE97532B858A1800D86D6F /* Categories.swift */; };
+		A0BE97562B859E8200D86D6F /* FormatAmount.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0BE97552B859E8200D86D6F /* FormatAmount.swift */; };
+		A0BE97582B859FC500D86D6F /* Double+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0BE97572B859FC500D86D6F /* Double+Extensions.swift */; };
+		A0D342B22B8556A30039C137 /* Icons.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0D342B12B8556A30039C137 /* Icons.swift */; };
+		A0D442C72B8C59E5002ACCC3 /* DetailedTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0D442C62B8C59E5002ACCC3 /* DetailedTransactionView.swift */; };
+		A0F4756F2B854F9700F205DA /* TryoexApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F4756E2B854F9700F205DA /* TryoexApp.swift */; };
+		A0F475712B854F9700F205DA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F475702B854F9700F205DA /* ContentView.swift */; };
+		A0F475752B854F9B00F205DA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0F475742B854F9B00F205DA /* Assets.xcassets */; };
+		A0F475782B854F9B00F205DA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0F475772B854F9B00F205DA /* Preview Assets.xcassets */; };
+		A0F475872B8551E800F205DA /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F475862B8551E800F205DA /* Transaction.swift */; };
+		A0F475892B85520600F205DA /* TransactionType.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F475882B85520600F205DA /* TransactionType.swift */; };
+		A0F4758B2B85528B00F205DA /* AddTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F4758A2B85528B00F205DA /* AddTransactionView.swift */; };
+		A0F4758D2B85532800F205DA /* FinancialDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F4758C2B85532800F205DA /* FinancialDashboardView.swift */; };
+		A0F4758F2B85536200F205DA /* Segments.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F4758E2B85536200F205DA /* Segments.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00C122B2B8D261500338A06 /* View+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extension.swift"; sourceTree = "<group>"; };
+		A016AD132B8FB40A00AB91B2 /* DeleteBudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteBudgetView.swift; sourceTree = "<group>"; };
+		A0243EE22B8C81D9008E29D7 /* DateIntervalPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateIntervalPickerView.swift; sourceTree = "<group>"; };
+		A0243EE42B8CB509008E29D7 /* AmountFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmountFormatter.swift; sourceTree = "<group>"; };
+		A026F3092B915E94000021CC /* SettingsManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsManagerView.swift; sourceTree = "<group>"; };
+		A026F30B2B915F46000021CC /* SelectCurrencyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectCurrencyView.swift; sourceTree = "<group>"; };
+		A039AAD02B856853008EA70D /* ScreenSizes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenSizes.swift; sourceTree = "<group>"; };
+		A048B6952B93B00700DD2E5D /* EraseAlldataView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EraseAlldataView.swift; sourceTree = "<group>"; };
+		A067CCE92B8F89250052A935 /* AddMonthlyBudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMonthlyBudgetView.swift; sourceTree = "<group>"; };
+		A067CCED2B8F9C650052A935 /* TransactionHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionHelper.swift; sourceTree = "<group>"; };
+		A067CCEF2B8FAC780052A935 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		A067CCF12B8FAC8B0052A935 /* Periods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Periods.swift; sourceTree = "<group>"; };
+		A0732EA62B90F987000145BD /* CurrencyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyViewModel.swift; sourceTree = "<group>"; };
+		A076BFBF2B86142D0066B137 /* TransactionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionCard.swift; sourceTree = "<group>"; };
+		A09624432B87ED02004477FB /* TransactionCardSubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionCardSubView.swift; sourceTree = "<group>"; };
+		A099B8092B9D963F000A0D7B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A0A241A92B89823A0097B638 /* ConfirmDeleteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfirmDeleteView.swift; sourceTree = "<group>"; };
+		A0A9C8222B8776720073054E /* DateFormatter+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateFormatter+Extensions.swift"; sourceTree = "<group>"; };
+		A0B251E92B8E59E3006AE2CB /* CurrencyHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyHelper.swift; sourceTree = "<group>"; };
+		A0B251EB2B8E6018006AE2CB /* CurrencyCodes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyCodes.swift; sourceTree = "<group>"; };
+		A0B251EF2B8E7488006AE2CB /* MonthlyBudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthlyBudgetView.swift; sourceTree = "<group>"; };
+		A0BE97532B858A1800D86D6F /* Categories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Categories.swift; sourceTree = "<group>"; };
+		A0BE97552B859E8200D86D6F /* FormatAmount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormatAmount.swift; sourceTree = "<group>"; };
+		A0BE97572B859FC500D86D6F /* Double+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Double+Extensions.swift"; sourceTree = "<group>"; };
+		A0D342B12B8556A30039C137 /* Icons.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Icons.swift; sourceTree = "<group>"; };
+		A0D442C62B8C59E5002ACCC3 /* DetailedTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailedTransactionView.swift; sourceTree = "<group>"; };
+		A0F4756B2B854F9700F205DA /* Tryoex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tryoex.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0F4756E2B854F9700F205DA /* TryoexApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TryoexApp.swift; sourceTree = "<group>"; };
+		A0F475702B854F9700F205DA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A0F475742B854F9B00F205DA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A0F475772B854F9B00F205DA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A0F475862B8551E800F205DA /* Transaction.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		A0F475882B85520600F205DA /* TransactionType.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TransactionType.swift; sourceTree = "<group>"; };
+		A0F4758A2B85528B00F205DA /* AddTransactionView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddTransactionView.swift; sourceTree = "<group>"; };
+		A0F4758C2B85532800F205DA /* FinancialDashboardView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FinancialDashboardView.swift; sourceTree = "<group>"; };
+		A0F4758E2B85536200F205DA /* Segments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Segments.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A0F475682B854F9700F205DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A039AACE2B85683E008EA70D /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				A067CCED2B8F9C650052A935 /* TransactionHelper.swift */,
+				A0B251E92B8E59E3006AE2CB /* CurrencyHelper.swift */,
+				A0BE97552B859E8200D86D6F /* FormatAmount.swift */,
+				A00C122B2B8D261500338A06 /* View+Extension.swift */,
+				A0243EE42B8CB509008E29D7 /* AmountFormatter.swift */,
+				A0A9C8222B8776720073054E /* DateFormatter+Extensions.swift */,
+				A0BE97572B859FC500D86D6F /* Double+Extensions.swift */,
+				A039AACF2B856844008EA70D /* Constants */,
+				A067CCEF2B8FAC780052A935 /* Date+Extensions.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		A039AACF2B856844008EA70D /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				A039AAD02B856853008EA70D /* ScreenSizes.swift */,
+				A0BE97532B858A1800D86D6F /* Categories.swift */,
+				A0B251EB2B8E6018006AE2CB /* CurrencyCodes.swift */,
+				A067CCF12B8FAC8B0052A935 /* Periods.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		A0732EA82B90F98E000145BD /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A0732EA62B90F987000145BD /* CurrencyViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A076BFBD2B8613FF0066B137 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A048B6952B93B00700DD2E5D /* EraseAlldataView.swift */,
+				A026F3092B915E94000021CC /* SettingsManagerView.swift */,
+				A026F30B2B915F46000021CC /* SelectCurrencyView.swift */,
+				A067CCE92B8F89250052A935 /* AddMonthlyBudgetView.swift */,
+				A0B251EF2B8E7488006AE2CB /* MonthlyBudgetView.swift */,
+				A076BFBF2B86142D0066B137 /* TransactionCard.swift */,
+				A0D442C62B8C59E5002ACCC3 /* DetailedTransactionView.swift */,
+				A0F4758A2B85528B00F205DA /* AddTransactionView.swift */,
+				A0F4758C2B85532800F205DA /* FinancialDashboardView.swift */,
+				A076BFBE2B86140D0066B137 /* Helpers */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A076BFBE2B86140D0066B137 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				A09624432B87ED02004477FB /* TransactionCardSubView.swift */,
+				A0A241A92B89823A0097B638 /* ConfirmDeleteView.swift */,
+				A0243EE22B8C81D9008E29D7 /* DateIntervalPickerView.swift */,
+				A016AD132B8FB40A00AB91B2 /* DeleteBudgetView.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		A0D442C52B8C59B7002ACCC3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A0F475882B85520600F205DA /* TransactionType.swift */,
+				A0F475862B8551E800F205DA /* Transaction.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A0F475622B854F9700F205DA = {
+			isa = PBXGroup;
+			children = (
+				A0F4756D2B854F9700F205DA /* Tryoex */,
+				A0F4756C2B854F9700F205DA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A0F4756C2B854F9700F205DA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A0F4756B2B854F9700F205DA /* Tryoex.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A0F4756D2B854F9700F205DA /* Tryoex */ = {
+			isa = PBXGroup;
+			children = (
+				A099B8092B9D963F000A0D7B /* Info.plist */,
+				A0732EA82B90F98E000145BD /* ViewModels */,
+				A039AACE2B85683E008EA70D /* Helpers */,
+				A0D342B12B8556A30039C137 /* Icons.swift */,
+				A076BFBD2B8613FF0066B137 /* Views */,
+				A0D442C52B8C59B7002ACCC3 /* Models */,
+				A0F4756E2B854F9700F205DA /* TryoexApp.swift */,
+				A0F475702B854F9700F205DA /* ContentView.swift */,
+				A0F475742B854F9B00F205DA /* Assets.xcassets */,
+				A0F475762B854F9B00F205DA /* Preview Content */,
+				A0F4758E2B85536200F205DA /* Segments.swift */,
+			);
+			path = Tryoex;
+			sourceTree = "<group>";
+		};
+		A0F475762B854F9B00F205DA /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A0F475772B854F9B00F205DA /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0F4756A2B854F9700F205DA /* Tryoex */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0F4757B2B854F9B00F205DA /* Build configuration list for PBXNativeTarget "Tryoex" */;
+			buildPhases = (
+				A0F475672B854F9700F205DA /* Sources */,
+				A0F475682B854F9700F205DA /* Frameworks */,
+				A0F475692B854F9700F205DA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Tryoex;
+			productName = Tryoex;
+			productReference = A0F4756B2B854F9700F205DA /* Tryoex.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0F475632B854F9700F205DA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					A0F4756A2B854F9700F205DA = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = A0F475662B854F9700F205DA /* Build configuration list for PBXProject "Tryoex" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A0F475622B854F9700F205DA;
+			productRefGroup = A0F4756C2B854F9700F205DA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0F4756A2B854F9700F205DA /* Tryoex */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A0F475692B854F9700F205DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0F475782B854F9B00F205DA /* Preview Assets.xcassets in Resources */,
+				A0F475752B854F9B00F205DA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A0F475672B854F9700F205DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A09624442B87ED02004477FB /* TransactionCardSubView.swift in Sources */,
+				A067CCEE2B8F9C650052A935 /* TransactionHelper.swift in Sources */,
+				A016AD142B8FB40A00AB91B2 /* DeleteBudgetView.swift in Sources */,
+				A0732EA72B90F987000145BD /* CurrencyViewModel.swift in Sources */,
+				A0F475712B854F9700F205DA /* ContentView.swift in Sources */,
+				A067CCF02B8FAC780052A935 /* Date+Extensions.swift in Sources */,
+				A0BE97582B859FC500D86D6F /* Double+Extensions.swift in Sources */,
+				A026F30A2B915E94000021CC /* SettingsManagerView.swift in Sources */,
+				A0F4758F2B85536200F205DA /* Segments.swift in Sources */,
+				A0B251F02B8E7488006AE2CB /* MonthlyBudgetView.swift in Sources */,
+				A039AAD12B856853008EA70D /* ScreenSizes.swift in Sources */,
+				A026F30C2B915F46000021CC /* SelectCurrencyView.swift in Sources */,
+				A0D342B22B8556A30039C137 /* Icons.swift in Sources */,
+				A0F4758D2B85532800F205DA /* FinancialDashboardView.swift in Sources */,
+				A0BE97562B859E8200D86D6F /* FormatAmount.swift in Sources */,
+				A048B6962B93B00700DD2E5D /* EraseAlldataView.swift in Sources */,
+				A0A241AA2B89823A0097B638 /* ConfirmDeleteView.swift in Sources */,
+				A0BE97542B858A1800D86D6F /* Categories.swift in Sources */,
+				A067CCF22B8FAC8B0052A935 /* Periods.swift in Sources */,
+				A0D442C72B8C59E5002ACCC3 /* DetailedTransactionView.swift in Sources */,
+				A0243EE52B8CB509008E29D7 /* AmountFormatter.swift in Sources */,
+				A0A9C8232B8776720073054E /* DateFormatter+Extensions.swift in Sources */,
+				A0243EE32B8C81D9008E29D7 /* DateIntervalPickerView.swift in Sources */,
+				A076BFC02B86142D0066B137 /* TransactionCard.swift in Sources */,
+				A0F4756F2B854F9700F205DA /* TryoexApp.swift in Sources */,
+				A0F475872B8551E800F205DA /* Transaction.swift in Sources */,
+				A0B251EA2B8E59E3006AE2CB /* CurrencyHelper.swift in Sources */,
+				A067CCEA2B8F89250052A935 /* AddMonthlyBudgetView.swift in Sources */,
+				A0F475892B85520600F205DA /* TransactionType.swift in Sources */,
+				A0B251EC2B8E6018006AE2CB /* CurrencyCodes.swift in Sources */,
+				A00C122C2B8D261500338A06 /* View+Extension.swift in Sources */,
+				A0F4758B2B85528B00F205DA /* AddTransactionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A0F475792B854F9B00F205DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A0F4757A2B854F9B00F205DA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A0F4757C2B854F9B00F205DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Tryoex/Preview Content\"";
+				DEVELOPMENT_TEAM = J2YNLTP33V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Tryoex/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tryoex ";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cama.app.Tryoex;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A0F4757D2B854F9B00F205DA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Tryoex/Preview Content\"";
+				DEVELOPMENT_TEAM = J2YNLTP33V;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Tryoex/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tryoex ";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cama.app.Tryoex;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A0F475662B854F9700F205DA /* Build configuration list for PBXProject "Tryoex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0F475792B854F9B00F205DA /* Debug */,
+				A0F4757A2B854F9B00F205DA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0F4757B2B854F9B00F205DA /* Build configuration list for PBXNativeTarget "Tryoex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0F4757C2B854F9B00F205DA /* Debug */,
+				A0F4757D2B854F9B00F205DA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A0F475632B854F9700F205DA /* Project object */;
+}
